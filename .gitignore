@@ -1,0 +1,21 @@
+# OpenTofu / Terraform
+.terraform/
+.tofu/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+
+# Ansible
+ansible/inventory.ini
+
+# SSH keys
+*.pem
+*.key
+
+# Kubeconfig
+kubeconfig.yaml
+
+# OS files
+.DS_Store
